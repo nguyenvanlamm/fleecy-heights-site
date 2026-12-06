@@ -4,15 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fleecy Heights: race four lambs up a tower of clouds</title>
-<meta name="description" content="Fleecy Heights is a one-thumb race up a tower of clouds for iPhone. Every puff you pluck leaves a hole. 60 nights in 5 skies, no ads, no tracking. Coming soon to the App Store.">
+<meta name="description" content="Fleecy Heights is a one-thumb race of four lambs up a tower of clouds for iPhone. Every puff you pluck leaves a hole. No ads. Coming soon to the App Store.">
 <link rel="canonical" href="https://nguyenvanlamm.github.io/fleecy-heights-site/">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="Fleecy Heights">
-<meta property="og:description" content="Race four lambs up a tower of clouds. Every puff you pluck leaves a hole.">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<meta property="og:site_name" content="Fleecy Heights">
+<meta property="og:title" content="Fleecy Heights: race four lambs up a tower of clouds">
+<meta property="og:description" content="A one-thumb race for iPhone. Every puff you pluck leaves a hole, and every hole drops someone a cloud down. Coming soon to the App Store.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://nguyenvanlamm.github.io/fleecy-heights-site/">
 <meta property="og:image" content="https://nguyenvanlamm.github.io/fleecy-heights-site/icon-512.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="The Fleecy Heights app icon: a lamb in a teal nightcap tumbling into a hole in the clouds under a blue sky">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Fleecy Heights: race four lambs up a tower of clouds">
+<meta name="twitter:description" content="A one-thumb race for iPhone. Every puff you pluck leaves a hole. Coming soon to the App Store.">
+<meta name="twitter:image" content="https://nguyenvanlamm.github.io/fleecy-heights-site/icon-512.png">
+<meta name="twitter:image:alt" content="The Fleecy Heights app icon: a lamb in a teal nightcap tumbling into a hole in the clouds under a blue sky">
 <meta name="theme-color" content="#F2A88E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,14 +31,55 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["VideoGame", "MobileApplication"],
-  "name": "Fleecy Heights",
-  "url": "https://nguyenvanlamm.github.io/fleecy-heights-site/",
-  "image": "https://nguyenvanlamm.github.io/fleecy-heights-site/icon-512.png",
-  "description": "A one-thumb race of four lambs up a tower of clouds. Every puff you pluck leaves a hole; holes drop you a cloud down.",
-  "operatingSystem": "iOS",
-  "applicationCategory": "GameApplication",
-  "inLanguage": "en"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://nguyenvanlamm.github.io/fleecy-heights-site/#website",
+      "name": "Fleecy Heights",
+      "url": "https://nguyenvanlamm.github.io/fleecy-heights-site/",
+      "inLanguage": "en"
+    },
+    {
+      "@type": ["VideoGame", "MobileApplication"],
+      "@id": "https://nguyenvanlamm.github.io/fleecy-heights-site/#game",
+      "name": "Fleecy Heights",
+      "url": "https://nguyenvanlamm.github.io/fleecy-heights-site/",
+      "image": "https://nguyenvanlamm.github.io/fleecy-heights-site/icon-512.png",
+      "screenshot": [
+        "https://nguyenvanlamm.github.io/fleecy-heights-site/screenshots/home.png",
+        "https://nguyenvanlamm.github.io/fleecy-heights-site/screenshots/game.png",
+        "https://nguyenvanlamm.github.io/fleecy-heights-site/screenshots/result.png"
+      ],
+      "description": "A one-thumb race for iPhone: four lambs in nightcaps climb a tower of clouds. Every puff you pluck leaves a permanent hole, and stepping into a hole drops you a cloud down and spills your puffs. Lay puffs as rungs on rope ladders; only the first lamb to the top clears the night. 60 nights in 5 skies. Coming soon to the App Store.",
+      "operatingSystem": "iOS",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Racing",
+      "gamePlatform": "iPhone",
+      "playMode": "SinglePlayer",
+      "numberOfPlayers": { "@type": "QuantitativeValue", "value": 1 },
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD",
+        "description": "Free to play. All 60 nights are free; two optional in-app purchases: Dandelion Clocks and Nightcap Trunk."
+      },
+      "privacyPolicy": "https://nguyenvanlamm.github.io/fleecy-heights-site/privacy.html",
+      "mainEntityOfPage": { "@id": "https://nguyenvanlamm.github.io/fleecy-heights-site/#website" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nguyenvanlamm.github.io/fleecy-heights-site/#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Does it have ads?", "acceptedAnswer": { "@type": "Answer", "text": "No. There are no ads, no tracking, no analytics and no account." } },
+        { "@type": "Question", "name": "Is it free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. All 60 nights are free. The two purchases are optional." } },
+        { "@type": "Question", "name": "Does it need the internet?", "acceptedAnswer": { "@type": "Answer", "text": "No. It plays offline, and progress is saved on your device." } },
+        { "@type": "Question", "name": "How long is a race?", "acceptedAnswer": { "@type": "Answer", "text": "Between 40 and 115 seconds." } },
+        { "@type": "Question", "name": "When can I play?", "acceptedAnswer": { "@type": "Answer", "text": "Fleecy Heights is coming soon to the App Store for iPhone." } }
+      ]
+    }
+  ]
 }
 </script>
 <style>

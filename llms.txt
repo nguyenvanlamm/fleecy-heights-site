@@ -1,0 +1,22 @@
+# Fleecy Heights
+
+> Fleecy Heights is a one-thumb race for iPhone where four lambs in nightcaps climb a tower of clouds and every puff you pluck leaves a hole, coming soon to the App Store.
+
+Facts:
+
+- Platform: iPhone (iOS). App Store only. Not released yet; there is no download link.
+- Play: drag anywhere to walk your lamb. Step over a cream puff to pluck it into your fleece. Every puff you pluck leaves a hole that never heals, so the cloud floor wears thin as the race goes on.
+- Risk: step into a hole, yours or a rival's, and you drop a cloud down and spill the puffs you were carrying.
+- Climbing: rope ladders hang from the cloud above. Each new rung costs one puff; once laid, any lamb can climb it for free.
+- Bumps: when two lambs bump, the one carrying more puffs wins; the other spills half its puffs and is knocked back.
+- Goal: four lambs race; you play one against three rivals played by the game. Only the first lamb over the stile at the top, counted "One!", clears the night.
+- Content: 60 nights in 5 skies (Puffball Sky, Mackerel Sky, Mares' Tails, Thunderhead, Moonrise), twelve nights each. A race takes 40 to 115 seconds, in portrait, with one hand.
+- Boosters, earned with Clovers: Dandelion (catches your first fall in a race), Thick Fleece (shrugs off the first bump you would have lost), Mend (fills the holes around you, up to twice a race).
+- Price model: free. All 60 nights are free, with no energy and no waiting. Two optional in-app purchases: Dandelion Clocks (8 Dandelions) and Nightcap Trunk (outfits for all four lambs, looks only).
+- Privacy: no ads, no analytics, no tracking and no account. The game plays offline, progress stays on the device, and nothing goes online except App Store purchases.
+
+## Pages
+
+- [Fleecy Heights home](https://nguyenvanlamm.github.io/fleecy-heights-site/): what the game is and how a race works
+- [Privacy Policy](https://nguyenvanlamm.github.io/fleecy-heights-site/privacy.html): what the game stores on your device and what it never collects
+- [Support](https://nguyenvanlamm.github.io/fleecy-heights-site/support.html): how to play, purchases and restoring them, progress, and how to get in touch
